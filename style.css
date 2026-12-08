@@ -18,3 +18,284 @@ section {
     padding: 30px;
     border-radius: 15px;
 }
+
+/* GENERAL SETTINGS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #fce4ec, #e8dfff);
+    color: #333;
+    line-height: 1.7;
+}
+
+/* PROFILE TOP */
+.profile {
+    text-align: center;
+    padding: 30px 20px;
+    background: linear-gradient(120deg, #d8b4fe, #fbcfe8);
+}
+
+.profile img {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid white;
+    margin-bottom: 12px;
+}
+
+.profile h1 {
+    color: #4c1d70;
+    font-size: 30px;
+}
+
+.profile h2 {
+    color: #704090;
+    font-size: 18px;
+}
+
+/* NAVIGATION BAR */
+header {
+    background: #5b347a;
+    padding: 15px 8%;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo {
+    color: white;
+    font-size: 27px;
+}
+
+#navLinks {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+#navLinks li {
+    list-style: none;
+}
+
+#navLinks a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+#navLinks a:hover {
+    color: #ffc8e0;
+}
+
+.menu-btn,
+#themeBtn {
+    background: #f5d0fe;
+    border: none;
+    padding: 9px 13px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+/* HERO SECTION */
+.hero {
+    min-height: 430px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.hero-text {
+    max-width: 800px;
+    background: white;
+    padding: 45px 30px;
+    border-radius: 25px;
+    box-shadow: 0 10px 30px rgba(80, 40, 100, 0.12);
+}
+
+.tag {
+    color: #a855a0;
+    font-weight: bold;
+}
+
+.hero h1 {
+    font-size: 42px;
+    margin: 15px 0;
+    color: #542b72;
+}
+
+.hero h1 span {
+    color: #d94691;
+}
+
+.hero h2 {
+    color: #80549b;
+    margin-bottom: 15px;
+}
+
+/* BUTTONS */
+.btn {
+    display: inline-block;
+    background: #7946a1;
+    color: white;
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 25px;
+    margin: 15px 8px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #d94691;
+    transform: translateY(-3px);
+}
+
+.secondary {
+    background: #d94691;
+}
+
+/* ALL SECTIONS */
+.section {
+    background: white;
+    margin: 35px auto;
+    padding: 45px 8%;
+    width: 90%;
+    border-radius: 22px;
+    box-shadow: 0 8px 25px rgba(80, 40, 100, 0.10);
+}
+
+.section h2 {
+    text-align: center;
+    font-size: 30px;
+    color: #63358a;
+    margin-bottom: 25px;
+}
+
+.section h2 span {
+    color: #d94691;
+}
+
+/* SKILLS */
+.skills-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 18px;
+}
+
+.skill {
+    background: #f4e8ff;
+    color: #663399;
+    padding: 18px;
+    text-align: center;
+    border-radius: 12px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.skill:hover {
+    background: #e9c9ff;
+    transform: translateY(-5px);
+}
+
+/* PROJECTS */
+.project-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 22px;
+}
+
+.project-card {
+    background: #fff0f7;
+    padding: 25px;
+    border-radius: 15px;
+    border-left: 5px solid #bd70c9;
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 20px rgba(80, 40, 100, 0.12);
+}
+
+.project-card h3 {
+    color: #713b91;
+    margin-bottom: 12px;
+}
+
+.technology {
+    color: #d94691;
+    font-weight: bold;
+}
+
+/* CONTACT */
+#contact {
+    text-align: center;
+}
+
+#contact a {
+    color: #8b45a9;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+#contact a:hover {
+    color: #d94691;
+}
+
+/* FOOTER */
+footer {
+    background: #5b347a;
+    color: white;
+    text-align: center;
+    padding: 22px;
+    margin-top: 40px;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 768px) {
+    .navbar {
+        gap: 15px;
+    }
+
+    #navLinks {
+        flex-direction: column;
+        width: 100%;
+        gap: 12px;
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .hero-text {
+        padding: 30px 18px;
+    }
+
+    .section {
+        width: 94%;
+        padding: 30px 18px;
+    }
+
+    .menu-btn,
+    #themeBtn {
+        margin: 5px;
+    }
+}
